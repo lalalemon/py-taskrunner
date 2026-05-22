@@ -167,3 +167,5 @@ pytest -v
 [MIT](LICENSE)
 
 <!-- history: 2026-05-21 -->
+
+<!-- history: 2026-05-22 -->
