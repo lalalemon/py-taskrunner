@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-26
+
+- wip: DAG construction module skeleton
+
 ## 2026-05-25
 
 - feat: basic DAG construction functionality
