@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-27
+
+- feat: add dependency resolution support
+
 ## 2026-05-26
 
 - wip: DAG construction module skeleton
