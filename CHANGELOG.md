@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-29
+
+- feat: error handling for DAG construction
+
 ## 2026-05-28
 
 - feat: add validation logic
