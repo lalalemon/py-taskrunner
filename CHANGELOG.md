@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-06-03
+
+- fix: handle edge case in parallel workers
+
 ## 2026-06-02
 
 - feat: add validation logic
